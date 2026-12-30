@@ -1,0 +1,122 @@
+{
+  "Version": 1,
+  "PasswordOption": "DoNotInclude",
+  "FavoriteConnections": [
+    {
+      "ConnectionString": "Data Source=172.17.100.17;Initial Catalog=AIS20121017170938;Persist Security Info=True;User ID=sa;Pooling=False;Multiple Active Result Sets=False;Encrypt=False;Trust Server Certificate=True;Application Name=\"Microsoft SQL Server Data Tools, SQL Server Object Explorer\";Command Timeout=0",
+      "DisplayName": "172.17.100.17",
+      "AdvancedProperties": "",
+      "Password": null
+    },
+    {
+      "ConnectionString": "Data Source=192.168.1.250;Initial Catalog=AIS20111221185954;Persist Security Info=True;User ID=sa;Pooling=False;Multiple Active Result Sets=False;Encrypt=False;Trust Server Certificate=True;Application Name=\"Microsoft SQL Server Data Tools, SQL Server Object Explorer\";Command Timeout=0",
+      "DisplayName": "192.168.1.250",
+      "AdvancedProperties": "",
+      "Password": null
+    },
+    {
+      "ConnectionString": "Data Source=172.17.101.20;Initial Catalog=ADS;Persist Security Info=True;User ID=sa;Pooling=False;Multiple Active Result Sets=False;Encrypt=False;Trust Server Certificate=True;Application Name=\"Microsoft SQL Server Data Tools, SQL Server Object Explorer\";Command Timeout=0",
+      "DisplayName": "172.17.101.20",
+      "AdvancedProperties": "",
+      "Password": null
+    },
+    {
+      "ConnectionString": "Data Source=172.17.100.17;Initial Catalog=AIS20150729154830;Persist Security Info=True;User ID=sa;Pooling=False;Multiple Active Result Sets=False;Encrypt=False;Trust Server Certificate=True;Application Name=\"Microsoft SQL Server Data Tools, SQL Server Object Explorer\";Command Timeout=0",
+      "DisplayName": "172.17.100.17",
+      "AdvancedProperties": "",
+      "Password": null
+    }
+  ],
+  "RecentConnections": [
+    {
+      "ConnectionString": "Data Source=172.17.101.20;Initial Catalog=ADS;Persist Security Info=True;User ID=sa;Pooling=False;Multiple Active Result Sets=False;Encrypt=False;Trust Server Certificate=True;Application Name=\"Microsoft SQL Server Data Tools, SQL Server Object Explorer\";Command Timeout=0",
+      "DisplayName": "172.17.101.20",
+      "AdvancedProperties": "",
+      "Password": null
+    },
+    {
+      "ConnectionString": "Data Source=172.17.100.3;Initial Catalog=AIS20170217140555;Persist Security Info=True;User ID=sa;Pooling=False;Multiple Active Result Sets=False;Encrypt=False;Trust Server Certificate=True;Application Name=\"Microsoft SQL Server Data Tools, SQL Server Object Explorer\";Command Timeout=0",
+      "DisplayName": "172.17.100.3",
+      "AdvancedProperties": "",
+      "Password": null
+    },
+    {
+      "ConnectionString": "Data Source=172.17.106.17;Initial Catalog=ais20041220;Persist Security Info=True;User ID=sa;Pooling=False;Multiple Active Result Sets=False;Encrypt=False;Trust Server Certificate=True;Application Name=\"Microsoft SQL Server Data Tools, SQL Server Object Explorer\";Command Timeout=0",
+      "DisplayName": "172.17.106.17",
+      "AdvancedProperties": "",
+      "Password": null
+    },
+    {
+      "ConnectionString": "Data Source=192.168.2.23;Initial Catalog=U9C;Persist Security Info=True;User ID=sa;Pooling=False;Multiple Active Result Sets=False;Encrypt=False;Trust Server Certificate=True;Application Name=\"Microsoft SQL Server Data Tools, SQL Server Object Explorer\";Command Timeout=0",
+      "DisplayName": "192.168.2.23",
+      "AdvancedProperties": "",
+      "Password": null
+    },
+    {
+      "ConnectionString": "Data Source=192.168.1.250;Initial Catalog=AIS20111221185954;Persist Security Info=True;User ID=sa;Pooling=False;Multiple Active Result Sets=False;Encrypt=False;Trust Server Certificate=True;Application Name=\"Microsoft SQL Server Data Tools, SQL Server Object Explorer\";Command Timeout=0",
+      "DisplayName": "192.168.1.250",
+      "AdvancedProperties": "",
+      "Password": null
+    },
+    {
+      "ConnectionString": "Data Source=172.17.100.17;Initial Catalog=AIS20150729154830;Persist Security Info=True;User ID=sa;Pooling=False;Multiple Active Result Sets=False;Encrypt=False;Trust Server Certificate=True;Application Name=\"Microsoft SQL Server Data Tools, SQL Server Object Explorer\";Command Timeout=0",
+      "DisplayName": "172.17.100.17",
+      "AdvancedProperties": "",
+      "Password": null
+    },
+    {
+      "ConnectionString": "Data Source=172.17.100.2;Initial Catalog=AIS20240926141628;Persist Security Info=True;User ID=kingdee;Pooling=False;Multiple Active Result Sets=False;Encrypt=False;Trust Server Certificate=True;Application Name=\"Microsoft SQL Server Data Tools, SQL Server Object Explorer\";Command Timeout=0",
+      "DisplayName": "172.17.100.2",
+      "AdvancedProperties": "",
+      "Password": null
+    },
+    {
+      "ConnectionString": "Data Source=172.17.106.13;Initial Catalog=AIS20200811101243;Persist Security Info=True;User ID=sa;Pooling=False;Multiple Active Result Sets=False;Encrypt=False;Trust Server Certificate=True;Application Name=\"Microsoft SQL Server Data Tools, SQL Server Object Explorer\";Command Timeout=0",
+      "DisplayName": "172.17.106.13",
+      "AdvancedProperties": "",
+      "Password": null
+    },
+    {
+      "ConnectionString": "Data Source=172.17.106.13;Initial Catalog=cxmt02;Persist Security Info=True;User ID=sa;Pooling=False;Multiple Active Result Sets=False;Encrypt=False;Trust Server Certificate=True;Application Name=\"Microsoft SQL Server Data Tools, SQL Server Object Explorer\";Command Timeout=0",
+      "DisplayName": "172.17.106.13",
+      "AdvancedProperties": "",
+      "Password": null
+    },
+    {
+      "ConnectionString": "Data Source=172.17.100.3;Initial Catalog=AIS20140515153756;Persist Security Info=True;User ID=sa;Pooling=False;Multiple Active Result Sets=False;Encrypt=False;Trust Server Certificate=True;Application Name=\"Microsoft SQL Server Data Tools, SQL Server Object Explorer\";Command Timeout=0",
+      "DisplayName": "172.17.100.3",
+      "AdvancedProperties": "",
+      "Password": null
+    },
+    {
+      "ConnectionString": "Data Source=172.17.100.17;Initial Catalog=AIS20051115170555;Persist Security Info=True;User ID=sa;Pooling=False;Multiple Active Result Sets=False;Encrypt=False;Trust Server Certificate=True;Application Name=\"Microsoft SQL Server Data Tools, SQL Server Object Explorer\";Command Timeout=0",
+      "DisplayName": "172.17.100.17",
+      "AdvancedProperties": "",
+      "Password": null
+    },
+    {
+      "ConnectionString": "Data Source=172.17.100.17;Initial Catalog=AIS20121017170938;Persist Security Info=True;User ID=sa;Pooling=False;Multiple Active Result Sets=False;Encrypt=False;Trust Server Certificate=True;Application Name=\"Microsoft SQL Server Data Tools, SQL Server Object Explorer\";Command Timeout=0",
+      "DisplayName": "172.17.100.17",
+      "AdvancedProperties": "",
+      "Password": null
+    },
+    {
+      "ConnectionString": "Data Source=172.17.100.3;Initial Catalog=AIS20060312113639;Persist Security Info=True;User ID=sa;Pooling=False;Multiple Active Result Sets=False;Encrypt=False;Trust Server Certificate=True;Application Name=\"Microsoft SQL Server Data Tools, SQL Server Object Explorer\";Command Timeout=0",
+      "DisplayName": "172.17.100.3",
+      "AdvancedProperties": "",
+      "Password": null
+    },
+    {
+      "ConnectionString": "Data Source=172.17.101.20;Initial Catalog=ODS;Persist Security Info=True;User ID=sa;Pooling=False;Multiple Active Result Sets=False;Encrypt=False;Trust Server Certificate=True;Application Name=\"Microsoft SQL Server Data Tools, SQL Server Object Explorer\";Command Timeout=0",
+      "DisplayName": "172.17.101.20",
+      "AdvancedProperties": "",
+      "Password": null
+    },
+    {
+      "ConnectionString": "Data Source=172.17.101.20;Initial Catalog=ADS;Integrated Security=True;Persist Security Info=False;Pooling=False;Multiple Active Result Sets=False;Encrypt=False;Trust Server Certificate=True;Application Name=\"Microsoft SQL Server Data Tools, SQL Server Object Explorer\";Command Timeout=0",
+      "DisplayName": "172.17.101.20",
+      "AdvancedProperties": "",
+      "Password": null
+    }
+  ]
+}
