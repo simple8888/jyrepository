@@ -24761,6 +24761,9 @@ order by input_time
 
 select sysdatetime() as input_time
 
+
+--查询销售预算已导入的分公司、年份和导入时间
+
 select '[销售预算已导入的分公司]' dim_company,'↓'fyear_budget,'↓'input_time
 Union all
 select dim_company,fyear,input_time from(
