@@ -4,7 +4,7 @@ select convert(varchar(7),DATEADD(MONTH, DATEDIFF(MONTH, 0, getdate())-1, 0),120
 ----跨年返回上个月 202504
 select replace(convert(varchar(7),DATEADD(MONTH, DATEDIFF(MONTH, 0, getdate())-1, 0),120),'-','')
 
----- mysql
+---- my SQL Server 2012
 select * from  [dbo].[fact_employee_cost_budget]
 where dim_company='廊坊天龙' and dim_date='2024年12月'
 
