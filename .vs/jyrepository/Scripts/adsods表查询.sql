@@ -24762,7 +24762,7 @@ order by input_time
 select sysdatetime() as input_time
 
 
---查询销售预算已导入的分公司、年份和导入时间
+--查询销售预算已导入的分公司、年份和导入时间  不好用
 
 select '[销售预算已导入的分公司]' dim_company,'↓'fyear_budget,'↓'input_time
 Union all
@@ -24810,6 +24810,13 @@ where dim_date like '2027%' and dim_company='武汉意航'
 group by dim_company,left(dim_date,4),convert(nvarchar(20),filling_time,120)
 order by convert(nvarchar(20),filling_time,120) 
 
+
+--经过[今年销售预算]清洗到fact_sales_amount_budget_thisyear_byfm后，供销售日报里的 今年销售预算(集团) 生成图表用。
+--自助ETL\企业运营数据分析\ADS_ETL\销售部\销售日报_k3\今年销售预算。
+--今年销售预算_按年摆月；销售日报在用，各分公司导完预算后，手动跑一次。
+select *
+from fact_sales_amount_budget_thisyear_byfm
+where dim_date like '2026%'
 
 select *
 from fact_sales_amount_budget_thisyear_byfm
