@@ -24835,6 +24835,11 @@ select *
 from fact_sales_amount_budget_thisyear_byfm
 where dim_date like '2027%'
 
+--删除集团销售预算金额按年汇总
+--delete from fact_sales_amount_budget_thisyear_byfm
+where dim_date like '2027%'
+
+
 --集团销售预算金额按年汇总
 select case when dim_date is null then '总计' else dim_date end as dim_date,
 sum(budget_amount) budget_amount
