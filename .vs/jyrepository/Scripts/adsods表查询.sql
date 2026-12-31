@@ -24811,7 +24811,8 @@ group by dim_company,left(dim_date,4),convert(nvarchar(20),filling_time,120)
 order by convert(nvarchar(20),filling_time,120) 
 
 
---经过[今年销售预算]清洗到fact_sales_amount_budget_thisyear_byfm后，供销售日报里的 今年销售预算(集团) 生成图表用。
+--经过[今年销售预算]清洗到fact_sales_amount_budget_thisyear_byfm后，
+--供销售日报里的 今年销售预算(集团) 生成图表用，
 --自助ETL\企业运营数据分析\ADS_ETL\销售部\销售日报_k3\今年销售预算。
 --今年销售预算_按年摆月；销售日报在用，各分公司导完预算后，手动跑一次。
 select *
@@ -24821,6 +24822,13 @@ where dim_date like '2026%'
 select *
 from fact_sales_amount_budget_thisyear_byfm
 where dim_date like '2027%'
+
+--集团销售预算金额按年汇总
+select case when dim_date is null then '总计' else dim_date end as dim_date,
+sum(budget_amount) budget_amount
+ from fact_sales_amount_budget_thisyear_byfm
+where dim_date like '2027%'
+group by cube(dim_date)
 
 
 
