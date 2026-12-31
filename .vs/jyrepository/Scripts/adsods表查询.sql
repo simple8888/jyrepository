@@ -24731,11 +24731,12 @@ order by dim_date
 
 select * 
 from fact_sales_amount_budget
-where dim_company='武汉意航' and convert(nvarchar(7),filling_time,120) like '2026-12%'  --and dim_date like '2027%'
+where dim_company='武汉意航' and convert(nvarchar(7),filling_time,120) like '2026-12%' and dim_date like '2027%'
 order by dim_date
 
+--删除分公司销售金额预算
 --delete from fact_sales_amount_budget
-where dim_company='长春天龙' and convert(nvarchar(7),filling_time,120) like '2026-12%' 
+where dim_company='武汉意航' and convert(nvarchar(7),filling_time,120) like '2026-12%' and dim_date like '2027%'
 
 
 
